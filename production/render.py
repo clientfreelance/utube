@@ -17,21 +17,21 @@ OUT = EP / "output"
 FPS, SR, VOICE, SPEED = 24, 24000, "af_heart", 0.86
 FONT = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
 INK = (58, 46, 52)
-FRIENDS = ["Bramble", "Dot", "Fern", "Clover", "Puddle"]
+FRIENDS = ["Pinku", "Tinku", "Fern", "Clover", "Puddle"]
 WORDS = ["One", "Two", "Three", "Four", "Five"]
 
 # (scene, spoken line, pause after in seconds, event)
 LONG = [
  ("plan", "Five friends are coming to the picnic.", 0.8, None),
- ("plan", "Bramble wants one apple for every friend.", 0.8, None),
+ ("plan", "Pinku wants one apple for every friend.", 0.8, None),
  ("plan", "Will you help count?", 3.0, None),
  ("count", "Here is the apple tree. Let's put the apples in the basket.", 0.8, None),
  *[("count", f"{w}.", 2.4, ("apple", i)) for i, w in enumerate(WORDS)],
  ("count", "How many apples are in the basket?", 3.0, None),
  ("count", "Five! There are five apples.", 1.6, ("total", 5)),
  ("share", "Here come the friends. Each friend gets one apple.", 1.0, None),
- ("share", "One apple for Bramble, the hedgehog.", 2.0, ("give", 0)),
- ("share", "One apple for Dot, the snail.", 2.0, ("give", 1)),
+ ("share", "One apple for Pinku, the hedgehog.", 2.0, ("give", 0)),
+ ("share", "One apple for Tinku, the snail.", 2.0, ("give", 1)),
  ("share", "One apple for Fern, the frog.", 2.0, ("give", 2)),
  ("share", "One apple for Clover, the rabbit.", 2.0, ("give", 3)),
  ("share", "And one apple for Puddle, the duck.", 2.0, ("give", 4)),
@@ -48,7 +48,7 @@ CHAPTERS = {"plan": "The picnic plan", "count": "Count five apples", "share": "O
             "again": "Count from the other side", "picnic": "Picnic time"}
 SHORTS = {
  "short1-count-five": [
-  ("count", "Can you count five apples with Bramble?", 0.6, None),
+  ("count", "Can you count five apples with Pinku?", 0.6, None),
   *[("count", f"{w}.", 1.7, ("apple", i)) for i, w in enumerate(WORDS)],
   ("count", "Five! Five apples in the basket. Good counting.", 2.0, ("total", 5))],
  "short2-one-each": [

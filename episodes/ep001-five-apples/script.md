@@ -3,7 +3,7 @@
 | In | Out | Scene | Narration |
 |---|---|---|---|
 | 00:00.6 | 00:02.9 | plan | Five friends are coming to the picnic. |
-| 00:03.7 | 00:06.2 | plan | Bramble wants one apple for every friend. |
+| 00:03.7 | 00:06.2 | plan | Pinku wants one apple for every friend. |
 | 00:07.0 | 00:08.3 | plan | Will you help count? |
 | 00:11.3 | 00:15.1 | count | Here is the apple tree. Let's put the apples in the basket. |
 | 00:15.9 | 00:16.6 | count | One. |
@@ -14,8 +14,8 @@
 | 00:31.8 | 00:33.8 | count | How many apples are in the basket? |
 | 00:36.8 | 00:38.6 | count | Five! There are five apples. |
 | 00:40.2 | 00:43.4 | share | Here come the friends. Each friend gets one apple. |
-| 00:44.4 | 00:46.8 | share | One apple for Bramble, the hedgehog. |
-| 00:48.8 | 00:50.8 | share | One apple for Dot, the snail. |
+| 00:44.4 | 00:46.8 | share | One apple for Pinku, the hedgehog. |
+| 00:48.8 | 00:50.8 | share | One apple for Tinku, the snail. |
 | 00:52.8 | 00:54.8 | share | One apple for Fern, the frog. |
 | 00:56.8 | 00:59.0 | share | One apple for Clover, the rabbit. |
 | 01:01.0 | 01:03.2 | share | And one apple for Puddle, the duck. |

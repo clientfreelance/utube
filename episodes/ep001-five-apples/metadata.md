@@ -5,7 +5,7 @@ Alternatives: Five Apples, Five Friends · One Apple for Each Friend · Can You 
 **Thumbnail (selected):** output/thumbnail-1.jpg. Numbers, host and apples match the story and stay readable small. 2 (one each) shows the cast but weaker "counting" signal; 3 (big 5) gives away less of the activity. Editorial judgement, not tested.
 
 **Description:**
-Five friends are coming to the picnic. Help Bramble the hedgehog count five apples and give one to each friend. For ages 3-5, best watched with a grown-up.
+Five friends are coming to the picnic. Help Pinku the hedgehog count five apples and give one to each friend. For ages 3-5, best watched with a grown-up.
 
 00:00 The picnic plan
 00:11 Count five apples
