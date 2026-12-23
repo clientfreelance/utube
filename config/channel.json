@@ -1,10 +1,16 @@
 {
- "channel_id": null,
- "identity_confirmed": false,
+ "channel_id": "UCuM69yseIul279NOhIBBMuA",
+ "identity_confirmed": "channel shown by owner; whether the kids pilot belongs on it is undecided",
  "language": "en",
  "age_band": "3-5",
  "made_for_kids": true,
  "mode": "RESEARCH_DRAFT",
  "paid_budget_usd": 0,
- "publish_authorized": false
+ "publish_authorized": false,
+ "handle": "@GkwithChief",
+ "name": "Gk with Chief",
+ "joined": "2026-07-10",
+ "public_videos_observed": 0,
+ "observed_on": "2026-12-23",
+ "source": "owner screenshot + public channel page and feed"
 }
