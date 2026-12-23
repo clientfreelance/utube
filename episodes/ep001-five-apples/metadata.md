@@ -1,5 +1,5 @@
 # E001 metadata
-**Title (selected):** Count to 5 with Bramble | Five Apples for the Picnic
+**Title (selected):** Count to 5 for Preschoolers | Five Apples for the Picnic
 Alternatives: Five Apples, Five Friends · One Apple for Each Friend · Can You Count the Apples? · The Picnic Counting Story
 
 **Thumbnail (selected):** output/thumbnail-1.jpg. Numbers, host and apples match the story and stay readable small. 2 (one each) shows the cast but weaker "counting" signal; 3 (big 5) gives away less of the activity. Editorial judgement, not tested.

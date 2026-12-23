@@ -1,6 +1,6 @@
 episode_id,idea,source,intent,age_band,benefit,unique_premise,cost_estimate,priority,status
 E001,Five Apples for the Picnic,editorial idea; no search data yet,"count to 5, one each",3-5,"count to 5, one each",Five Apples for the Picnic with the Bramble cast,$0 cash (local tools),90,rendered draft
-E002,Who Gets a Turn on the Log?,editorial idea; no search data yet,taking turns,3-5,taking turns,Who Gets a Turn on the Log? with the Bramble cast,$0 cash (local tools),84,next pilot
+E002,Which Basket? A Colour Sorting Picnic,research/niche_search_stats.csv,sort by colour,3-5,sort by colour,Story sorting of safe picnic things with the Bramble cast,$0 cash (local tools),85,next pilot
 E003,Three Stepping Stones,editorial idea; no search data yet,"count to 3, order words",3-5,"count to 3, order words",Three Stepping Stones with the Bramble cast,$0 cash (local tools),82,next pilot
 E004,The Missing Plate,editorial idea; no search data yet,one-to-one matching,3-5,one-to-one matching,The Missing Plate with the Bramble cast,$0 cash (local tools),80,backlog
 E005,"Big Leaf, Small Leaf",editorial idea; no search data yet,size comparison,3-5,size comparison,"Big Leaf, Small Leaf with the Bramble cast",$0 cash (local tools),65,backlog

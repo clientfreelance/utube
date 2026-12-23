@@ -3,6 +3,7 @@ Name check: one web search for "Bramble and Dot" found no kids show. This is not
 
 - Audience: ages 3-5 watching with a grown-up. English. Made for Kids.
 - Promise: one small maths idea per story, told slowly, with time to answer.
+- E002 tests colour sorting with the same cast (see research/evidence.md).
 - Positioning: calm story counting, not songs or fast cuts.
 - Format: about 2 minute story plus at most 2 standalone Shorts.
 - Series bible: Bramble (hedgehog, host), Dot (snail), Fern (frog), Clover (rabbit), Puddle (duck). Flat shapes, dark outline, soft sky and meadow. Friends never argue, scare or tease. Food shown is safe food only. Every episode resolves fully.

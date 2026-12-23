@@ -1,16 +1,16 @@
 niche,age_band,language,format,demand,momentum,opportunity,repeatability,feasibility,benefit,economics,raw_score,confidence,adjusted_score,gate,evidence_links,decision
-Calm counting stories,3-5,en,animated long + Shorts,4,3,3,4,5,5,2,75.0,low (0.6),45.0,pass,research/evidence.md,selected pilot
-Social-skill stories,3-5,en,animated long + Shorts,3,3,3,4,4,5,2,68.0,low (0.6),40.8,pass,research/evidence.md,alternative
-Simple nature science,3-5,en,animated long + Shorts,4,3,2,4,3,5,2,67.0,low (0.6),40.2,pass,research/evidence.md,shortlist
-Gentle bedtime stories,3-5,en,animated long + Shorts,4,3,2,4,4,3,3,66.0,low (0.6),39.6,pass,research/evidence.md,not selected
-Shape and pattern stories,3-5,en,animated long + Shorts,3,2,3,4,5,4,2,65.0,low (0.6),39.0,pass,research/evidence.md,not selected
-Original animal stories,3-5,en,animated long + Shorts,4,3,2,4,3,3,2,63.0,low (0.6),37.8,pass,research/evidence.md,not selected
-Puzzles and spot-it (6-8),6-8,en,animated long + Shorts,3,3,2,4,4,4,2,62.0,low (0.6),37.2,pass,research/evidence.md,not selected
-Original musical learning,3-5,en,animated long + Shorts,5,3,1,3,2,4,3,62.0,low (0.6),37.2,pass,research/evidence.md,not selected
-Colour sorting games,3-5,en,animated long + Shorts,4,2,2,3,5,3,2,61.0,low (0.6),36.6,pass,research/evidence.md,not selected
-Vocabulary and first words,3-5,en,animated long + Shorts,4,2,1,3,4,4,2,57.0,low (0.6),34.2,pass,research/evidence.md,not selected
-How-to-draw,3-5,en,animated long + Shorts,4,2,1,4,3,3,3,57.0,low (0.6),34.2,pass,research/evidence.md,not selected
-Geography (6-8),6-8,en,animated long + Shorts,3,2,2,4,3,4,2,57.0,low (0.6),34.2,pass,research/evidence.md,not selected
-Transport concepts,3-5,en,animated long + Shorts,4,2,1,3,3,3,2,53.0,low (0.6),31.8,pass,research/evidence.md,not selected
-Safe crafts,3-5,en,animated long + Shorts,3,2,2,3,2,4,2,52.0,low (0.6),31.2,pass (needs adult-supervision review),research/evidence.md,not selected
-Building and assembly,3-5,en,animated long + Shorts,3,2,2,3,2,3,2,50.0,low (0.6),30.0,pass,research/evidence.md,not selected
+Colour sorting games,3-5,en,animated long + Shorts,5,2,4,3,5,3,2,74.0,medium (0.8),59.2,pass,research/niche_search_stats.csv,top score
+Original musical learning,3-5,en,animated long + Shorts,5,5,2,3,2,4,3,72.0,medium (0.8),57.6,pass,research/niche_search_stats.csv,shortlist
+Transport concepts,3-5,en,animated long + Shorts,5,3,3,3,3,3,2,69.0,medium (0.8),55.2,pass,research/niche_search_stats.csv,shortlist
+Calm counting stories,3-5,en,animated long + Shorts,2,3,4,4,5,5,2,69.0,medium (0.8),55.2,pass,research/niche_search_stats.csv,not selected
+Geography (6-8),6-8,en,animated long + Shorts,3,2,5,4,3,4,2,69.0,medium (0.8),55.2,pass,research/niche_search_stats.csv,not selected
+Building and assembly,3-5,en,animated long + Shorts,3,4,5,3,2,3,2,68.0,medium (0.8),54.4,pass,research/niche_search_stats.csv,not selected
+Vocabulary and first words,3-5,en,animated long + Shorts,4,4,2,3,4,4,2,67.0,medium (0.8),53.6,pass,research/niche_search_stats.csv,not selected
+Shape and pattern stories,3-5,en,animated long + Shorts,3,1,4,4,5,4,2,66.0,medium (0.8),52.8,pass,research/niche_search_stats.csv,not selected
+How-to-draw,3-5,en,animated long + Shorts,4,4,1,4,3,3,3,63.0,medium (0.8),50.4,pass,research/niche_search_stats.csv,not selected
+Safe crafts,3-5,en,animated long + Shorts,4,5,1,3,2,4,2,62.0,medium (0.8),49.6,pass (needs adult-supervision review),research/niche_search_stats.csv,not selected
+Social-skill stories,3-5,en,animated long + Shorts,1,1,5,4,4,5,2,60.0,medium (0.8),48.0,pass,research/niche_search_stats.csv,not selected
+Original animal stories,3-5,en,animated long + Shorts,2,5,2,4,3,3,2,59.0,medium (0.8),47.2,pass,research/niche_search_stats.csv,not selected
+Simple nature science,3-5,en,animated long + Shorts,2,1,3,4,3,5,2,55.0,medium (0.8),44.0,pass,research/niche_search_stats.csv,not selected
+Puzzles and spot-it (6-8),6-8,en,animated long + Shorts,1,2,3,4,4,4,2,53.0,medium (0.8),42.4,pass,research/niche_search_stats.csv,not selected
+Gentle bedtime stories,3-5,en,animated long + Shorts,1,3,1,4,4,3,3,47.0,medium (0.8),37.6,pass,research/niche_search_stats.csv,not selected

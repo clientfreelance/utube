@@ -11,6 +11,8 @@
 | Listened to audio end to end (pronunciation, mix) | NOT DONE, needs a person |
 | Watched in real time (motion, pacing) | NOT DONE, needs a person |
 | Short captions against platform UI overlap on a phone | NOT DONE |
-| Official policy pages read in full | NOT DONE (blocked) |
+| Against YouTube kids quality principles (answer 10774223, read 2026-12-23): learning is accurate, clear story, not promotional | pass (self-review) |
+| Audience-setting, monetization and disclosure policy pages | NOT DONE |
+| Competitor thumbnails viewed | NOT DONE (image host not allowed) |
 
 Known weaknesses: animation is simple (bobbing, arcs, no lip movement); long static stretches in the share and recount scenes; small empty upper area in 16:9.
