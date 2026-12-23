@@ -1,0 +1,31 @@
+episode_id,idea,source,intent,age_band,benefit,unique_premise,cost_estimate,priority,status
+E001,Five Apples for the Picnic,editorial idea; no search data yet,"count to 5, one each",3-5,"count to 5, one each",Five Apples for the Picnic with the Bramble cast,$0 cash (local tools),90,rendered draft
+E002,Who Gets a Turn on the Log?,editorial idea; no search data yet,taking turns,3-5,taking turns,Who Gets a Turn on the Log? with the Bramble cast,$0 cash (local tools),84,next pilot
+E003,Three Stepping Stones,editorial idea; no search data yet,"count to 3, order words",3-5,"count to 3, order words",Three Stepping Stones with the Bramble cast,$0 cash (local tools),82,next pilot
+E004,The Missing Plate,editorial idea; no search data yet,one-to-one matching,3-5,one-to-one matching,The Missing Plate with the Bramble cast,$0 cash (local tools),80,backlog
+E005,"Big Leaf, Small Leaf",editorial idea; no search data yet,size comparison,3-5,size comparison,"Big Leaf, Small Leaf with the Bramble cast",$0 cash (local tools),65,backlog
+E006,Puddle's Round Things,editorial idea; no search data yet,circles,3-5,circles,Puddle's Round Things with the Bramble cast,$0 cash (local tools),64,backlog
+E007,Two Socks for Clover,editorial idea; no search data yet,pairs,3-5,pairs,Two Socks for Clover with the Bramble cast,$0 cash (local tools),70,backlog
+E008,Dot Is Slow and That Is Fine,editorial idea; no search data yet,patience,3-5,patience,Dot Is Slow and That Is Fine with the Bramble cast,$0 cash (local tools),69,backlog
+E009,"Red, Yellow, Red",editorial idea; no search data yet,AB patterns,3-5,AB patterns,"Red, Yellow, Red with the Bramble cast",$0 cash (local tools),68,backlog
+E010,Fern Counts the Splashes,editorial idea; no search data yet,counting sounds,3-5,counting sounds,Fern Counts the Splashes with the Bramble cast,$0 cash (local tools),67,backlog
+E011,More Berries or More Pebbles?,editorial idea; no search data yet,more and fewer,3-5,more and fewer,More Berries or More Pebbles? with the Bramble cast,$0 cash (local tools),76,backlog
+E012,The Empty Basket,editorial idea; no search data yet,meaning of zero,3-5,meaning of zero,The Empty Basket with the Bramble cast,$0 cash (local tools),75,backlog
+E013,Who Is First in Line?,editorial idea; no search data yet,first to fifth,3-5,first to fifth,Who Is First in Line? with the Bramble cast,$0 cash (local tools),64,backlog
+E014,Bramble Feels Wobbly,editorial idea; no search data yet,naming a feeling,3-5,naming a feeling,Bramble Feels Wobbly with the Bramble cast,$0 cash (local tools),70,backlog
+E015,Sharing Six Pears,editorial idea; no search data yet,equal sharing,3-5,equal sharing,Sharing Six Pears with the Bramble cast,$0 cash (local tools),69,backlog
+E016,Triangle Tent,editorial idea; no search data yet,triangles,3-5,triangles,Triangle Tent with the Bramble cast,$0 cash (local tools),68,backlog
+E017,"Under, Over, Beside",editorial idea; no search data yet,position words,3-5,position words,"Under, Over, Beside with the Bramble cast",$0 cash (local tools),67,backlog
+E018,The Quiet Count to Ten,editorial idea; no search data yet,count to 10,3-5,count to 10,The Quiet Count to Ten with the Bramble cast,$0 cash (local tools),66,backlog
+E019,Sorting the Picnic Things,editorial idea; no search data yet,sorting by kind,3-5,sorting by kind,Sorting the Picnic Things with the Bramble cast,$0 cash (local tools),65,backlog
+E020,"A Seed, A Sprout, A Flower",editorial idea; no search data yet,sequence and nature,3-5,sequence and nature,"A Seed, A Sprout, A Flower with the Bramble cast",$0 cash (local tools),64,backlog
+E021,Rainy Day Raindrop Count,editorial idea; no search data yet,estimate then count,3-5,estimate then count,Rainy Day Raindrop Count with the Bramble cast,$0 cash (local tools),70,backlog
+E022,Clover Asks for Help,editorial idea; no search data yet,asking for help,3-5,asking for help,Clover Asks for Help with the Bramble cast,$0 cash (local tools),69,backlog
+E023,"Long Scarf, Short Scarf",editorial idea; no search data yet,length,3-5,length,"Long Scarf, Short Scarf with the Bramble cast",$0 cash (local tools),68,backlog
+E024,"Heavy Pumpkin, Light Feather",editorial idea; no search data yet,weight,3-5,weight,"Heavy Pumpkin, Light Feather with the Bramble cast",$0 cash (local tools),67,backlog
+E025,Puddle Says Sorry,editorial idea; no search data yet,repairing a mistake,3-5,repairing a mistake,Puddle Says Sorry with the Bramble cast,$0 cash (local tools),66,backlog
+E026,"Five Friends, Four Cups",editorial idea; no search data yet,"one short, problem solving",3-5,"one short, problem solving","Five Friends, Four Cups with the Bramble cast",$0 cash (local tools),78,backlog
+E027,"Morning, Afternoon, Night",editorial idea; no search data yet,time order,3-5,time order,"Morning, Afternoon, Night with the Bramble cast",$0 cash (local tools),64,backlog
+E028,Squares in the Blanket,editorial idea; no search data yet,squares,3-5,squares,Squares in the Blanket with the Bramble cast,$0 cash (local tools),70,backlog
+E029,Counting Backwards Before Sleep,editorial idea; no search data yet,count down from 5,3-5,count down from 5,Counting Backwards Before Sleep with the Bramble cast,$0 cash (local tools),69,backlog
+E030,The Picnic Puzzle,editorial idea; no search data yet,review of counting and shapes,3-5,review of counting and shapes,The Picnic Puzzle with the Bramble cast,$0 cash (local tools),68,backlog

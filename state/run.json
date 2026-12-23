@@ -1,0 +1,15 @@
+{
+ "run_id": "2026-12-23-01",
+ "stage": "QA",
+ "episode": "E001",
+ "stop_switch": false,
+ "retries": 0,
+ "cost_usd": 0,
+ "verified_account_actions": [],
+ "blockers": [
+  "no YouTube Studio access",
+  "youtube.com/trends/support hosts blocked",
+  "human audio/video review"
+ ],
+ "next": "owner watch-through, then YouTube search research"
+}

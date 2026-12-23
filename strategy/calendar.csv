@@ -1,0 +1,5 @@
+date,episode_id,format,stage,approval_status,owner,dependency
+2026-12-24,E001,long + 2 Shorts,QA: human watch-through,not requested,owner,
+2027-01-04,E001,long,READY,needed,owner,channel confirmed
+2027-01-11,E002,long,SCRIPTED,needed,studio,
+2027-01-18,E003,long,SCRIPTED,needed,studio,
