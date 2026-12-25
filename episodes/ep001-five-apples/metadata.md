@@ -9,9 +9,9 @@ Five friends are coming to the picnic. Help Pinku the hedgehog count five apples
 
 00:00 The picnic plan
 00:18 Count five apples
-00:47 One apple for each friend
-01:19 Count from the other side
-01:40 Picnic time
+00:46 One apple for each friend
+01:18 Count from the other side
+01:39 Picnic time
 
 Narration uses a synthetic voice. Art and music made for this video.
 

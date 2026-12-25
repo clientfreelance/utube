@@ -14,7 +14,7 @@ from kokoro_onnx import Kokoro
 ROOT = Path(__file__).resolve().parents[1]
 EP = ROOT / "episodes" / "ep001-five-apples"
 OUT = EP / "output"
-FPS, SR, VOICE, SPEED = 30, 24000, "af_heart", 0.92
+FPS, SR, VOICE, SPEED = 30, 24000, "af_bella", 0.92
 FONT = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
 INK = (58, 46, 52)
 FRIENDS = ["Pinku", "Tinku", "Fern", "Clover", "Puddle"]

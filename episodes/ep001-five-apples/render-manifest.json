@@ -2,7 +2,7 @@
  "outputs": {
   "ep001-long": {
    "file": "output/ep001-long.mp4",
-   "duration_s": 108.55,
+   "duration_s": 108.15,
    "size": "1920x1080",
    "fps": 30,
    "chapters": [
@@ -15,190 +15,190 @@
      "Count five apples"
     ],
     [
-     "00:39",
+     "00:38",
      "One apple for each friend"
     ],
     [
-     "01:11",
+     "01:10",
      "Count from the other side"
     ],
     [
-     "01:32",
+     "01:31",
      "Picnic time"
     ]
    ],
    "cues": [
     {
      "start": 0.6,
-     "end": 2.8,
+     "end": 2.84,
      "scene": "plan",
      "line": "Five friends are coming to the picnic."
     },
     {
-     "start": 3.6,
-     "end": 5.92,
+     "start": 3.64,
+     "end": 6.01,
      "scene": "plan",
      "line": "Pinku wants one apple for every friend."
     },
     {
-     "start": 6.72,
-     "end": 7.94,
+     "start": 6.81,
+     "end": 7.81,
      "scene": "plan",
      "line": "Will you help count?"
     },
     {
-     "start": 10.94,
-     "end": 14.46,
+     "start": 10.81,
+     "end": 14.31,
      "scene": "count",
      "line": "Here is the apple tree. Let's put the apples in the basket."
     },
     {
-     "start": 15.26,
-     "end": 15.9,
+     "start": 15.11,
+     "end": 15.69,
      "scene": "count",
      "line": "One."
     },
     {
-     "start": 18.3,
-     "end": 19.05,
+     "start": 18.09,
+     "end": 18.66,
      "scene": "count",
      "line": "Two."
     },
     {
-     "start": 21.45,
-     "end": 22.21,
+     "start": 21.06,
+     "end": 21.68,
      "scene": "count",
      "line": "Three."
     },
     {
-     "start": 24.61,
-     "end": 25.36,
+     "start": 24.08,
+     "end": 24.7,
      "scene": "count",
      "line": "Four."
     },
     {
-     "start": 27.76,
-     "end": 28.55,
+     "start": 27.1,
+     "end": 27.74,
      "scene": "count",
      "line": "Five."
     },
     {
-     "start": 30.95,
-     "end": 32.76,
+     "start": 30.14,
+     "end": 31.93,
      "scene": "count",
      "line": "How many apples are in the basket?"
     },
     {
-     "start": 35.76,
-     "end": 37.51,
+     "start": 34.93,
+     "end": 36.79,
      "scene": "count",
      "line": "Five! There are five apples."
     },
     {
-     "start": 39.11,
-     "end": 41.99,
+     "start": 38.39,
+     "end": 41.37,
      "scene": "share",
      "line": "Here come the friends. Each friend gets one apple."
     },
     {
-     "start": 42.99,
-     "end": 45.13,
+     "start": 42.37,
+     "end": 44.61,
      "scene": "share",
      "line": "One apple for Pinku, the hedgehog."
     },
     {
-     "start": 47.13,
-     "end": 49.15,
+     "start": 46.61,
+     "end": 48.7,
      "scene": "share",
      "line": "One apple for Tinku, the snail."
     },
     {
-     "start": 51.15,
-     "end": 53.03,
+     "start": 50.7,
+     "end": 52.6,
      "scene": "share",
      "line": "One apple for Fern, the frog."
     },
     {
-     "start": 55.03,
-     "end": 57.1,
+     "start": 54.6,
+     "end": 56.69,
      "scene": "share",
      "line": "One apple for Clover, the rabbit."
     },
     {
-     "start": 59.1,
-     "end": 61.19,
+     "start": 58.69,
+     "end": 60.72,
      "scene": "share",
      "line": "And one apple for Puddle, the duck."
     },
     {
-     "start": 63.19,
-     "end": 64.87,
+     "start": 62.72,
+     "end": 64.41,
      "scene": "share",
      "line": "Does every friend have an apple?"
     },
     {
-     "start": 67.67,
-     "end": 69.64,
+     "start": 67.21,
+     "end": 69.3,
      "scene": "share",
      "line": "Yes! And there are none left over."
     },
     {
-     "start": 71.24,
-     "end": 74.78,
+     "start": 70.9,
+     "end": 74.59,
      "scene": "again",
      "line": "Let's count again. This time, we will start on the other side."
     },
     {
-     "start": 75.78,
-     "end": 76.42,
+     "start": 75.59,
+     "end": 76.16,
      "scene": "again",
      "line": "One."
     },
     {
-     "start": 78.22,
-     "end": 78.97,
+     "start": 77.96,
+     "end": 78.54,
      "scene": "again",
      "line": "Two."
     },
     {
-     "start": 80.77,
-     "end": 81.53,
+     "start": 80.34,
+     "end": 80.96,
      "scene": "again",
      "line": "Three."
     },
     {
-     "start": 83.33,
-     "end": 84.08,
+     "start": 82.76,
+     "end": 83.38,
      "scene": "again",
      "line": "Four."
     },
     {
-     "start": 85.88,
-     "end": 86.67,
+     "start": 85.18,
+     "end": 85.82,
      "scene": "again",
      "line": "Five."
     },
     {
-     "start": 88.47,
-     "end": 90.77,
+     "start": 87.62,
+     "end": 90.13,
      "scene": "again",
      "line": "Still five! We can start on either side."
     },
     {
-     "start": 92.57,
-     "end": 95.47,
+     "start": 91.93,
+     "end": 94.86,
      "scene": "picnic",
      "line": "Five friends, and five apples. Picnic time!"
     },
     {
-     "start": 96.97,
-     "end": 100.71,
+     "start": 96.36,
+     "end": 100.2,
      "scene": "picnic",
      "line": "Can you find five things near you? Ask a grown-up to count with you."
     },
     {
-     "start": 103.21,
-     "end": 105.55,
+     "start": 102.7,
+     "end": 105.15,
      "scene": "picnic",
      "line": "Thank you for counting with us. Bye bye!"
     }
@@ -206,50 +206,50 @@
   },
   "short1-count-five": {
    "file": "output/short1-count-five.mp4",
-   "duration_s": 20.85,
+   "duration_s": 20.02,
    "size": "1080x1920",
    "fps": 30,
    "chapters": [],
    "cues": [
     {
      "start": 0.6,
-     "end": 2.73,
+     "end": 2.61,
      "scene": "count",
      "line": "Can you count five apples with Pinku?"
     },
     {
-     "start": 3.33,
-     "end": 3.97,
+     "start": 3.21,
+     "end": 3.78,
      "scene": "count",
      "line": "One."
     },
     {
-     "start": 5.67,
-     "end": 6.42,
+     "start": 5.48,
+     "end": 6.06,
      "scene": "count",
      "line": "Two."
     },
     {
-     "start": 8.12,
-     "end": 8.89,
+     "start": 7.76,
+     "end": 8.38,
      "scene": "count",
      "line": "Three."
     },
     {
-     "start": 10.59,
-     "end": 11.33,
+     "start": 10.08,
+     "end": 10.69,
      "scene": "count",
      "line": "Four."
     },
     {
-     "start": 13.03,
-     "end": 13.82,
+     "start": 12.39,
+     "end": 13.03,
      "scene": "count",
      "line": "Five."
     },
     {
-     "start": 15.52,
-     "end": 18.85,
+     "start": 14.73,
+     "end": 18.02,
      "scene": "count",
      "line": "Five! Five apples in the basket. Good counting."
     }
@@ -257,50 +257,50 @@
   },
   "short2-one-each": {
    "file": "output/short2-one-each.mp4",
-   "duration_s": 19.69,
+   "duration_s": 19.18,
    "size": "1080x1920",
    "fps": 30,
    "chapters": [],
    "cues": [
     {
      "start": 0.6,
-     "end": 3.65,
+     "end": 3.78,
      "scene": "share",
      "line": "Five friends, five apples. One for each friend!"
     },
     {
-     "start": 4.45,
-     "end": 5.26,
+     "start": 4.58,
+     "end": 5.28,
      "scene": "share",
      "line": "Pinku."
     },
     {
-     "start": 6.56,
-     "end": 7.39,
+     "start": 6.58,
+     "end": 7.27,
      "scene": "share",
      "line": "Tinku."
     },
     {
-     "start": 8.69,
-     "end": 9.44,
+     "start": 8.57,
+     "end": 9.16,
      "scene": "share",
      "line": "Fern."
     },
     {
-     "start": 10.74,
-     "end": 11.55,
+     "start": 10.46,
+     "end": 11.15,
      "scene": "share",
      "line": "Clover."
     },
     {
-     "start": 12.85,
-     "end": 13.66,
+     "start": 12.45,
+     "end": 13.13,
      "scene": "share",
      "line": "Puddle."
     },
     {
-     "start": 14.96,
-     "end": 17.69,
+     "start": 14.43,
+     "end": 17.18,
      "scene": "share",
      "line": "Everyone has one apple. Enjoy your picnic!"
     }
