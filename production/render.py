@@ -302,7 +302,7 @@ def build_audio(tts, lines):
     buf = music(int(t * SR))
     for a, at in voice: mix(buf, a * .9 / max(.9, np.abs(a).max()), at)
     for c in cues:
-        if c["event"] and c["event"][0] in ("apple", "give"):
+        if c["event"] and c["event"][0] in ("apple", "give", "sort"):
             mix(buf, tone(880, .5, .07, 9), c["end"] + .15)
     f = int(SR * 1.2)
     buf[-f:] *= np.linspace(1, 0, f)
@@ -314,7 +314,8 @@ def stamp(s, sep=","):
     return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02}{sep}{ms%1000:03}"
 
 
-def render(tts, name, lines, vertical):
+def render(tts, name, lines, vertical, draw=None, out=None):
+    draw, out = draw or frame, out or OUT
     audio, cues, dur = build_audio(tts, lines)
     W, H = (1080, 1920) if vertical else (1920, 1080)
     with tempfile.NamedTemporaryFile(suffix=".wav") as wav:
@@ -323,7 +324,7 @@ def render(tts, name, lines, vertical):
             "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav.name,
             "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p",
             "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "160k",
-            "-shortest", "-movflags", "+faststart", str(OUT / f"{name}.mp4")], stdin=subprocess.PIPE)
+            "-shortest", "-movflags", "+faststart", str(out / f"{name}.mp4")], stdin=subprocess.PIPE)
         for n in range(int(dur * FPS)):
             t = n / FPS
             scene, events = cues[0]["scene"], []
@@ -332,10 +333,10 @@ def render(tts, name, lines, vertical):
                     scene, events = c["scene"], []
                 if c["event"] and c["start"] <= t and c["scene"] == scene:
                     events.append((*c["event"], c["start"]))
-            ff.stdin.write(frame(scene, t, events, vertical).tobytes())
+            ff.stdin.write(draw(scene, t, events, vertical).tobytes())
         ff.stdin.close()
         assert ff.wait() == 0
-    (OUT / f"{name}.srt").write_text("".join(
+    (out / f"{name}.srt").write_text("".join(
         f"{i}\n{stamp(c['start'])} --> {stamp(c['end'] + .3)}\n{c['line']}\n\n" for i, c in enumerate(cues, 1)))
     return cues, dur
 

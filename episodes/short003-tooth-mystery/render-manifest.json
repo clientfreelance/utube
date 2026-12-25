@@ -1,0 +1,49 @@
+{
+ "duration_s": 31.54,
+ "size": "1080x1920",
+ "cost_usd": 0,
+ "status": "rendered draft, not uploaded",
+ "youtube_video_id": null,
+ "cues": [
+  {
+   "start": 0.6,
+   "end": 3.46,
+   "line": "Uh oh! What are these yellow spots on my tooth?"
+  },
+  {
+   "start": 4.06,
+   "end": 6.17,
+   "line": "Detective Tinku is on the case!"
+  },
+  {
+   "start": 6.67,
+   "end": 8.7,
+   "line": "Clue one: a sticky cookie crumb."
+  },
+  {
+   "start": 9.6,
+   "end": 11.86,
+   "line": "Clue two: a very dry toothbrush."
+  },
+  {
+   "start": 12.76,
+   "end": 14.38,
+   "line": "Who did it? Can you guess?"
+  },
+  {
+   "start": 16.38,
+   "end": 19.92,
+   "line": "It was plaque! Sticky stuff that stays when we skip brushing."
+  },
+  {
+   "start": 20.52,
+   "end": 23.74,
+   "line": "Let's brush. Round and round, top and bottom."
+  },
+  {
+   "start": 26.24,
+   "end": 29.74,
+   "line": "Clean and shiny! Brush morning and night, with a grown-up."
+  }
+ ]
+}

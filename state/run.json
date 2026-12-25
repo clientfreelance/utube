@@ -1,7 +1,7 @@
 {
  "run_id": "2026-12-23-01",
  "stage": "QA",
- "episode": "E001",
+ "episode": "E002",
  "stop_switch": false,
  "retries": 0,
  "cost_usd": 0,
@@ -11,5 +11,5 @@
   "human audio/video review",
   "competitor thumbnails not viewed (i.ytimg.com not allowed)"
  ],
- "next": "owner watch-through of E001, then script E002 colour sorting"
+ "next": "owner watch-through of E002 and Short 003"
 }

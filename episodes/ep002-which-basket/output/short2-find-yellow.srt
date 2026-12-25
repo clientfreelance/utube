@@ -1,0 +1,8 @@
+1
+00:00:00,600 --> 00:00:02,564
+Can you find the yellow one?
+
+2
+00:00:05,764 --> 00:00:07,515
+The banana is yellow!
+

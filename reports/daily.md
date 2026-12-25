@@ -5,6 +5,7 @@
 - Account actions: none. Nothing uploaded, published or changed.
 - Retention and learning rules: none (nothing published).
 - Cost: $0.
+- 2026-12-25: rendered E002 (long + 2 Shorts) and Short 003 (tooth mystery). Drafts, nothing uploaded.
 - Environment change (approved by owner): Default now allows www.youtube.com, suggestqueries, trends and support.google.com.
 - Blocked: Studio access; competitor thumbnails.
 - Approvals needed: any upload or channel change.
