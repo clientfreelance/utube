@@ -8,10 +8,10 @@ Alternatives: Five Apples, Five Friends · One Apple for Each Friend · Can You 
 Five friends are coming to the picnic. Help Pinku the hedgehog count five apples and give one to each friend. For ages 3-5, best watched with a grown-up.
 
 00:00 The picnic plan
-00:11 Count five apples
-00:40 One apple for each friend
-01:13 Count from the other side
-01:35 Picnic time
+00:10 Count five apples
+00:39 One apple for each friend
+01:11 Count from the other side
+01:32 Picnic time
 
 Narration uses a synthetic voice. Art and music made for this video.
 

@@ -14,7 +14,7 @@ from kokoro_onnx import Kokoro
 ROOT = Path(__file__).resolve().parents[1]
 EP = ROOT / "episodes" / "ep001-five-apples"
 OUT = EP / "output"
-FPS, SR, VOICE, SPEED = 24, 24000, "af_heart", 0.86
+FPS, SR, VOICE, SPEED = 30, 24000, "af_heart", 0.92
 FONT = "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf"
 INK = (58, 46, 52)
 FRIENDS = ["Pinku", "Tinku", "Fern", "Clover", "Puddle"]
@@ -75,17 +75,20 @@ def sprite(w, h, paint, ss=3):
     return im.resize((w, h), Image.LANCZOS)
 
 
-def face(p, cx, cy, gap=34, r=9):
+def face(p, cx, cy, gap=34, r=9, shut=False):
     for s in (-1, 1):
         x = cx + s * gap
-        p.e((x - r, cy - r, x + r, cy + r), INK, 0)
-        p.e((x - 2, cy - 6, x + 4, cy), "white", 0)
+        if shut:
+            p.a((x - r - 2, cy - r, x + r + 2, cy + r), 20, 160, 6)
+        else:
+            p.e((x - r, cy - r, x + r, cy + r), INK, 0)
+            p.e((x - 2, cy - 6, x + 4, cy), "white", 0)
         p.e((x + s * 14 - 13, cy + 16, x + s * 14 + 13, cy + 32), (245, 150, 150), 0)
     p.a((cx - 22, cy + 2, cx + 22, cy + 32), 20, 160, 6)
 
 
 @lru_cache(None)
-def friend(i):
+def friend(i, shut=False):
     def paint(p):
         if i == 0:  # hedgehog
             pts = []
@@ -95,7 +98,7 @@ def friend(i):
                 pts.append((150 + r * math.cos(a), 185 + r * math.sin(a)))
             p.p(pts + [(245, 260), (55, 260)], (139, 101, 78))
             p.e((72, 100, 228, 275), (244, 210, 170))
-            face(p, 150, 165); p.e((138, 183, 162, 200), INK, 0)
+            face(p, 150, 165, shut=shut); p.e((138, 183, 162, 200), INK, 0)
         elif i == 1:  # snail
             p.r((45, 190, 260, 278), 44, (178, 214, 150))
             p.e((130, 80, 285, 245), (232, 150, 90))
@@ -103,23 +106,23 @@ def friend(i):
             for x in (60, 125):
                 p.l([(100, 175), (x, 70)], 9); p.e((x - 14, 52, x + 14, 80), "white")
                 p.e((x - 6, 60, x + 6, 72), INK, 0)
-            p.e((40, 135, 165, 260), (178, 214, 150)); face(p, 102, 185, 24)
+            p.e((40, 135, 165, 260), (178, 214, 150)); face(p, 102, 185, 24, shut=shut)
         elif i == 2:  # frog
             p.e((55, 140, 245, 285), (110, 185, 105))
             for x in (100, 200): p.e((x - 40, 70, x + 40, 150), (110, 185, 105))
             p.e((60, 105, 240, 235), (110, 185, 105), 0)
             p.e((100, 215, 200, 280), (210, 235, 170), 0)
-            face(p, 150, 118, 50, 14)
+            face(p, 150, 118, 50, 14, shut=shut)
         elif i == 3:  # rabbit
             for x in (110, 190):
                 p.e((x - 27, 5, x + 27, 150), (236, 232, 236)); p.e((x - 11, 25, x + 11, 120), (245, 175, 185), 0)
             p.e((75, 175, 225, 285), (236, 232, 236)); p.e((70, 90, 230, 235), (236, 232, 236))
-            face(p, 150, 148); p.e((140, 165, 160, 180), (230, 120, 140), 0)
+            face(p, 150, 148, shut=shut); p.e((140, 165, 160, 180), (230, 120, 140), 0)
         else:  # duck
             p.e((55, 160, 250, 285), (255, 217, 82))
             p.p([(230, 205), (285, 175), (245, 250)], (255, 217, 82))
             p.e((75, 70, 225, 215), (255, 217, 82))
-            face(p, 150, 118); p.e((112, 140, 188, 178), (245, 145, 50)); p.l([(118, 159), (182, 159)], 4)
+            face(p, 150, 118, shut=shut); p.e((112, 140, 188, 178), (245, 145, 50)); p.l([(118, 159), (182, 159)], 4)
     return sprite(300, 300, paint)
 
 
@@ -160,19 +163,138 @@ def background(w, h):
     g = int(h * 0.68)
     a = np.zeros((h, w, 3), np.uint8)
     t = np.linspace(0, 1, g)[:, None, None]
-    a[:g] = (np.array([160, 208, 236]) * (1 - t) + np.array([233, 244, 236]) * t).astype(np.uint8)
-    a[g:] = (158, 201, 120)
+    a[:g] = (np.array([64, 176, 255]) * (1 - t) + np.array([200, 240, 255]) * t).astype(np.uint8)
+    a[g:] = (108, 208, 72)
     im = Image.fromarray(a).convert("RGBA")
     def paint(p):
-        p.e((w - 250, 60, w - 110, 200), (255, 222, 120), 0)
-        for x, y in ((260, 150), (w * 0.55, 90)):
-            for dx, dy, r in ((0, 20, 45), (55, 0, 62), (115, 22, 44)):
-                p.e((x + dx - r, y + dy - r, x + dx + r, y + dy + r), (250, 252, 252), 0)
-        p.e((-w * .3, g - 90, w * .65, g + 200), (178, 214, 135), 0)
-        p.e((w * .4, g - 60, w * 1.3, g + 230), (168, 208, 128), 0)
-        p.p([(0, g + 40), (w, g + 40), (w, h), (0, h)], (158, 201, 120), 0)
+        p.e((-w * .3, g - 90, w * .65, g + 200), (142, 224, 86), 0)
+        p.e((w * .4, g - 60, w * 1.3, g + 230), (126, 216, 80), 0)
+        p.p([(0, g + 40), (w, g + 40), (w, h), (0, h)], (108, 208, 72), 0)
     im.alpha_composite(sprite(w, h, paint, 2))
     return im
+
+
+def _star(colour, size=64):
+    pts = [(32 + (30 if i % 2 == 0 else 10) * math.sin(i * math.pi / 4), 32 - (30 if i % 2 == 0 else 10) * math.cos(i * math.pi / 4)) for i in range(8)]
+    return sprite(64, 64, lambda p: p.p(pts, colour, 0))
+
+
+SPARK = [(255, 236, 80), (255, 255, 255), (255, 110, 170), (120, 230, 255), (190, 140, 255)]
+
+
+@lru_cache(None)
+def star(k):
+    return _star(SPARK[k % len(SPARK)])
+
+
+def sparkles(im, t, t0, x, y, reach=260, n=14):
+    """A one-off burst of stars flying outward from (x, y), starting at t0."""
+    u = (t - t0) / 1.1
+    if not 0 <= u <= 1: return
+    for i in range(n):
+        a = i * 2 * math.pi / n + i
+        d = reach * (1 - (1 - u) ** 2) * (.6 + .4 * (i % 3) / 2)
+        put(im, star(i), x + d * math.cos(a), y + d * math.sin(a) + 90 * u * u, max(.1, (1 - u) * 1.3))
+
+
+@lru_cache(None)
+def _sun():
+    def paint(p):
+        for i in range(12):
+            a = i * math.pi / 6
+            p.p([(150 + 75 * math.cos(a - .16), 150 + 75 * math.sin(a - .16)), (150 + 145 * math.cos(a), 150 + 145 * math.sin(a)),
+                 (150 + 75 * math.cos(a + .16), 150 + 75 * math.sin(a + .16))], (255, 190, 40), 0)
+    return sprite(300, 300, paint, 2)
+
+
+@lru_cache(None)
+def _sunface():
+    def paint(p):
+        p.e((5, 5, 155, 155), (255, 224, 60), 4)
+        face(p, 80, 70, 28, 8)
+    return sprite(160, 160, paint)
+
+
+@lru_cache(None)
+def _cloud():
+    def paint(p):
+        for x, y, r in ((60, 75, 45), (115, 55, 58), (175, 78, 44)):
+            p.e((x - r, y - r, x + r, y + r), (255, 255, 255), 0)
+    return sprite(230, 130, paint)
+
+
+@lru_cache(None)
+def _flower(k):
+    colour = [(255, 90, 140), (255, 200, 40), (170, 110, 255), (255, 130, 40)][k % 4]
+    def paint(p):
+        p.l([(40, 60), (40, 118)], 8, (50, 150, 60))
+        for i in range(6):
+            x, y = 40 + 22 * math.cos(i * math.pi / 3), 40 + 22 * math.sin(i * math.pi / 3)
+            p.e((x - 16, y - 16, x + 16, y + 16), colour, 0)
+        p.e((27, 27, 53, 53), (255, 245, 150), 3)
+    return sprite(80, 120, paint)
+
+
+@lru_cache(None)
+def _wing(k):
+    colour = [(255, 100, 180), (255, 160, 40)][k]
+    def paint(p):
+        p.e((4, 6, 46, 48), colour, 3); p.e((44, 6, 86, 48), colour, 3)
+        p.e((12, 40, 46, 70), colour, 3); p.e((44, 40, 78, 70), colour, 3)
+        p.r((40, 14, 50, 68), 5, INK, 0)
+    return sprite(90, 76, paint)
+
+
+def scenery(w, h, t):
+    """Moving background: turning sun, drifting clouds, swaying flowers, butterflies."""
+    im = background(w, h).copy()
+    put(im, _sun().rotate(t * 14, Image.BICUBIC), w - 180, 140)
+    put(im, _sunface(), w - 180, 140, 1 + .04 * math.sin(t * 3))
+    for i, (x, y, v) in enumerate(((100, 130, 28), (w * .45, 80, 18), (w * .75, 330, 36))):
+        put(im, _cloud(), (x + t * v) % (w + 300) - 150, y + 8 * math.sin(t + i))
+    for i in range(10):
+        x = (i + .5) * w / 10 + 25 * math.sin(i * 7)
+        put(im, _flower(i).rotate(10 * math.sin(t * 2.4 + i), Image.BICUBIC, center=(40, 118)), x, h - 75 - 35 * (i % 2))
+    for k in range(2):
+        x = (w * (.15 + .55 * k) + 90 * t * (1 if k == 0 else -1)) % (w + 200) - 100
+        y = h * (.22 + .12 * k) + 60 * math.sin(t * 2 + k * 2)
+        wing = _wing(k)
+        flap = .35 + .65 * abs(math.sin(t * 9 + k))
+        put(im, wing.resize((max(1, int(wing.width * flap)), wing.height), Image.BILINEAR), x, y)
+    return im
+
+
+@lru_cache(None)
+def _limb(colour):
+    return sprite(90, 44, lambda p: p.e((3, 3, 87, 41), colour))
+
+
+@lru_cache(None)
+def _shadow():
+    return sprite(220, 40, lambda p: p.e((0, 0, 219, 39), (40, 90, 30, 70), 0))
+
+
+LIMB = [(139, 101, 78), (150, 190, 120), (110, 185, 105), (236, 232, 236), (245, 180, 60)]
+
+
+def actor(im, i, x, y, scale, t, cheer=False):
+    """A character that hops with squash and stretch, sways, waves and blinks."""
+    beat = abs(math.sin(t * math.pi * (1.9 if cheer else 1.15) + i * .8))
+    lift = beat * (90 if cheer else 34) * scale
+    squash = .12 * (1 - min(1, beat * 3))
+    sx, sy = scale * (1 + squash), scale * (1 - squash)
+    put(im, _shadow(), x, y + 135 * scale, scale * (1.1 - .35 * beat))
+    body = friend(i, (t + i * .7) % 2.9 < .14)
+    layer = Image.new("RGBA", (440, 440))
+    if i != 1:                                     # the snail has no arms or feet
+        wave = 35 * math.sin(t * 9 + i) if cheer else 18 * math.sin(t * 3.5 + i)
+        for s in (-1, 1):
+            put(layer, _limb(LIMB[i]).rotate(s * (25 + wave), Image.BICUBIC, expand=True), 220 + s * 130, 260 - s * 0 - wave * .6)
+            put(layer, _limb(LIMB[i]), 220 + s * 55, 355)
+    put(layer, body, 220, 220)
+    layer = layer.rotate((9 if cheer else 5) * math.sin(t * 2.6 + i), Image.BICUBIC, center=(220, 360))
+    layer = layer.resize((int(440 * sx), int(440 * sy)), Image.BILINEAR)
+    put(im, layer, x, y - lift + 220 * (scale - sy) * .6)
 
 
 def put(im, s, cx, cy, scale=1.0):
@@ -194,7 +316,7 @@ def ease(x):
 def frame(scene, t, events, vertical):
     """events: list of (kind, index, start_time) that have started by time t."""
     W, H = (1080, 1920) if vertical else (1920, 1080)
-    im = background(W, H).copy()
+    im = scenery(W, H, t)
     bob = lambda i: 6 * math.sin(t * 2.1 + i * 1.3)
     got = {k: {i: s for kk, i, s in events if kk == k} for k in ("apple", "give", "point")}
     total = next((i for k, i, _ in events if k == "total"), None)
@@ -202,10 +324,10 @@ def frame(scene, t, events, vertical):
     scale = 0.68 if vertical else 1.0
     fy = 1250 if vertical else 720
     if scene == "plan":
-        put(im, friend(0), W / 2, H * .30 + bob(0), 1.6)
+        actor(im, 0, W / 2, H * .30, 1.6, t, True)
         for i, x in enumerate(xs):
             put(im, sprite_plate(), x, fy + 110, scale)
-            put(im, friend(i), x, fy - 40 + bob(i), scale * .8)
+            actor(im, i, x, fy - 40, scale * .8, t)
     elif scene == "count":
         tx, ty = (540, 750) if vertical else (400, 520)
         bx, by = (540, 1400) if vertical else (1250, 780)
@@ -225,9 +347,10 @@ def frame(scene, t, events, vertical):
             (x0, y0), (x1, y1) = start(i), slot(i)
             y = y0 + (y1 - y0) * u - 180 * math.sin(math.pi * u)
             put(im, apple(), x0 + (x1 - x0) * u, y, 1 + .15 * u)
-            if u >= 1: text(im, str(i + 1), x1, y1 - 120 * k, int(90 * k))
+            sparkles(im, t, got["apple"][i] + 1.1, x1, y1, 150, 10)
+            if u >= 1: text(im, str(i + 1), x1, y1 - 120 * k + 10 * math.sin(t * 6 + i), int(90 * k))
         if not vertical:
-            put(im, friend(0), 1760, 830 + bob(0), .85)
+            actor(im, 0, 1760, 830, .85, t, total is not None)
         if vertical:
             text(im, "COUNT TO 5", W / 2, 230, 130, (255, 232, 110))
         if total:
@@ -242,12 +365,13 @@ def frame(scene, t, events, vertical):
             put(im, basket(), bx, by + 70, .75)
         for i, (x, y) in enumerate(pos):
             put(im, sprite_plate(), x, y + 160 * k, k)
-            put(im, friend(i), x, y + bob(i), k)
+            actor(im, i, x, y, k, t, i in got["give"] and t - got["give"][i] < 2.5 or scene == "picnic")
         for i, (x, y) in enumerate(pos):
             if scene == "share":
                 sx, sy = bx + (i - 2) * 100, by
                 u = ease((t - got["give"][i]) / 1.2) if i in got["give"] else 0
                 put(im, apple(), sx + (x - sx) * u, sy + (y + 165 * k - sy) * u, k)
+                if i in got["give"]: sparkles(im, t, got["give"][i] + 1.2, x, y + 100 * k, 170, 10)
             else:
                 put(im, apple(), x, y + 165 * k)
         if vertical:
@@ -282,9 +406,13 @@ def music(n):
     """Original soft pentatonic loop, synthesized here (no third-party audio)."""
     buf = np.zeros(n)
     notes = [392, 440, 523.25, 440, 329.63, 392, 440, 293.66]
-    beat, k = 0.75, 0
+    beat, k = 0.5, 0
+    rng = np.random.default_rng(1)
+    shaker = rng.standard_normal(int(SR * .07)) * np.exp(-np.arange(int(SR * .07)) / SR * 70) * .006
     while k * beat < n / SR:
-        mix(buf, tone(notes[k % 8], 1.4, .022, 3.2), k * beat)
+        mix(buf, tone(notes[k % 8], .9, .026, 5), k * beat)
+        mix(buf, tone(notes[(k + 2) % 8] * 2, .3, .008, 12), (k + .5) * beat)
+        mix(buf, shaker, (k + .5) * beat)
         if k % 4 == 0: mix(buf, tone(notes[k % 8] / 2, 2.8, .018, 1.4), k * beat)
         k += 1
     return buf
@@ -314,6 +442,29 @@ def stamp(s, sep=","):
     return f"{ms//3600000:02}:{ms//60000%60:02}:{ms//1000%60:02}{sep}{ms%1000:03}"
 
 
+def effects(im, t, cues, scene):
+    W, H = im.size
+    im = im.convert("RGBA")
+    for i in range(9):                                   # slow twinkles
+        u = (t * .7 + i * .37) % 1
+        x, y = (i * 397 + int(t * .7 + i * .37) * 211) % W, 320 + (i * 173) % int(H * .35)
+        put(im, star(i), x, y, max(.05, .7 * math.sin(math.pi * u)))
+    if scene == cues[-1]["scene"]:                       # confetti for the ending
+        start = next(c["start"] for c in cues if c["scene"] == scene)
+        d = ImageDraw.Draw(im)
+        for i in range(70):
+            y = (t - start) * (170 + i % 5 * 45) - (i * 67) % 900
+            if not -20 < y < H: continue
+            x = (i * 149) % W + 30 * math.sin(t * 3 + i)
+            a = t * 5 + i
+            d.line((x - 11 * math.cos(a), y - 11 * math.sin(a), x + 11 * math.cos(a), y + 11 * math.sin(a)), SPARK[i % 5], 9)
+    pop = max([0] + [1 - (t - c["start"]) / .5 for c in cues if c["event"] and 0 <= t - c["start"] < .5])
+    z = 1.015 + .012 * math.sin(t * .8) + .045 * math.sin(math.pi * pop)
+    w, h = W / z, H / z
+    x0 = (W - w) / 2 * (1 + .8 * math.sin(t * .35))
+    return im.resize((W, H), Image.BILINEAR, box=(x0, (H - h) / 2, x0 + w, (H - h) / 2 + h)).convert("RGB")
+
+
 def render(tts, name, lines, vertical, draw=None, out=None):
     draw, out = draw or frame, out or OUT
     audio, cues, dur = build_audio(tts, lines)
@@ -333,7 +484,7 @@ def render(tts, name, lines, vertical, draw=None, out=None):
                     scene, events = c["scene"], []
                 if c["event"] and c["start"] <= t and c["scene"] == scene:
                     events.append((*c["event"], c["start"]))
-            ff.stdin.write(draw(scene, t, events, vertical).tobytes())
+            ff.stdin.write(effects(draw(scene, t, events, vertical), t, cues, scene).tobytes())
         ff.stdin.close()
         assert ff.wait() == 0
     (out / f"{name}.srt").write_text("".join(

@@ -76,36 +76,52 @@ def frame(scene, t, events, vertical):
     at = {k if k != "clue" else f"clue{i}": s for k, i, s in events}
     at.update(EVENTS)
     on = {k: s for k, s in at.items() if s <= t}
-    im = r.background(W, H).copy()
-    cy = 780
-    r.put(im, tooth(), 540, cy)
+    im = r.scenery(W, H, t)
     clean = r.ease((t - on["brush"]) / 3.0) if "brush" in on else 0
+    group = Image.new("RGBA", (W, H))                 # tooth, spots and face move together
+    cy = 780
+    r.put(group, tooth(), 540, cy)
     spots = Image.new("RGBA", (W, H))
-    for x, y, a, b in ((420, 570, 80, 55), (700, 690, 60, 70), (400, 790, 70, 50), (660, 900, 55, 45)):
-        blob = r.sprite(a, b, lambda p: p.e((0, 0, a - 1, b - 1), (240, 200, 60), 0))
-        r.put(spots, blob, x, y)
+    for i, (x, y, a, b) in enumerate(((420, 570, 80, 55), (700, 690, 60, 70), (400, 790, 70, 50), (660, 900, 55, 45))):
+        blob = r.sprite(a, b, lambda p: p.e((0, 0, a - 1, b - 1), (240, 190, 40), 0))
+        r.put(spots, blob, x, y, 1 + .16 * math.sin(t * 6 + i * 2))
     spots.putalpha(spots.getchannel("A").point(lambda v: int(v * (1 - clean))))
-    im.alpha_composite(spots)
-    mouth(im, clean > .6, 540, cy + 80)
+    group.alpha_composite(spots)
+    mouth(group, clean > .6, 540, cy + 80)
+    happy = scene == "shine"
+    hop = abs(math.sin(t * math.pi * (1.8 if happy else 1.1))) * (80 if happy else 26)
+    tilt = (10 if happy else 5) * math.sin(t * (5 if happy else 2.5))
+    if scene == "brush": tilt, hop = 7 * math.sin(t * 14), 0
+    group = group.rotate(tilt, Image.BICUBIC, center=(540, 1000))
+    im.alpha_composite(group, (0, -int(hop)))
     title = {"hook": "UH OH!", "clue": "WHO DID IT?", "answer": "PLAQUE!", "brush": "BRUSH!", "shine": "ALL CLEAN!"}[scene]
-    r.text(im, title, 540, 230, 140, YELLOW)
-    r.put(im, r.friend(0), 230, 1450 + 6 * math.sin(t * 2.1), 1.2)
-    r.put(im, r.friend(1), 820, 1470 + 6 * math.sin(t * 2.1 + 1.3), 1.2)
+    r.text(im, title, 540, 230 + 14 * math.sin(t * 4), int(140 + 10 * math.sin(t * 5)), YELLOW)
+    cheer = scene in ("brush", "shine")
+    r.actor(im, 0, 230, 1450, 1.2, t, cheer)
+    r.actor(im, 1, 820 + (70 * math.sin(t * 1.3) if scene in ("hook", "clue") else 0), 1470, 1.2, t, cheer)
     if scene in ("hook", "clue"):
-        r.put(im, lens(), 930 + 30 * math.sin(t * 1.6), 1290, .9)
+        r.put(im, lens().rotate(14 * math.sin(t * 3), Image.BICUBIC), 860 + 120 * math.sin(t * 1.3), 1230 + 40 * math.sin(t * 2.6), .9)
     if scene == "clue":
-        if "clue0" in on: r.put(im, cookie(), 190, 1160, r.ease((t - on["clue0"]) / .4) * .9 + .1)
-        if "clue1" in on: r.put(im, brush(), 760, 1150, .65)
+        for k, art, x, y, size in (("clue0", cookie(), 190, 1130, 1.0), ("clue1", brush(), 760, 1130, .65)):
+            if k in on:
+                grow = r.ease((t - on[k]) / .45) * size
+                r.put(im, art.rotate(10 * math.sin(t * 4), Image.BICUBIC, expand=True), x, y + 18 * math.sin(t * 5), grow + .05)
+                r.sparkles(im, t, on[k], x, y, 220, 14)
+    if scene == "answer" and "answer" in on:
+        r.sparkles(im, t, on["answer"], 540, 780, 480, 22)
     if "brush" in on and scene == "brush":
-        x, y = 540 + 190 * math.sin((t - on["brush"]) * 4), 800 + 150 * math.sin((t - on["brush"]) * 1.7)
+        x, y = 540 + 200 * math.sin((t - on["brush"]) * 8), 800 + 160 * math.sin((t - on["brush"]) * 3)
         r.put(im, brush(), x + 80, y)
-        for i in range(9):
-            bx, by = 540 + 270 * math.cos(i * 2.4), 800 + 260 * math.sin(i * 1.7) - 25 * math.sin(t * 2 + i)
-            bubble = r.sprite(70, 70, lambda p: p.e((4, 4, 66, 66), (225, 245, 255, 200), 3, (130, 180, 210)))
-            r.put(im, bubble, bx, by, .6 + .5 * (i % 3) / 2)
-    if scene == "shine":
-        for i, (x, y) in enumerate(((250, 520), (850, 560), (870, 980), (220, 930))):
-            r.put(im, star(), x, y, .8 + .25 * math.sin(t * 4 + i))
+        for i in range(18):
+            u = (t * .9 + i * .31) % 1
+            bx, by = 540 + 330 * math.cos(i * 2.4 + t), 900 + 180 * math.sin(i * 1.7) - 320 * u
+            bubble = r.sprite(70, 70, lambda p: p.e((4, 4, 66, 66), (225, 245, 255, 200), 3, (90, 160, 210)))
+            r.put(im, bubble, bx, by, .5 + .8 * u)
+    if scene == "shine" and "shine" in on:
+        start = on["shine"]
+        for i, (x, y) in enumerate(((270, 560), (820, 600), (540, 430), (300, 960), (800, 930))):
+            r.sparkles(im, t, start + (t - start) // 1.4 * 1.4 + i * .18, x, y, 170, 10)
+            r.put(im, star(), x, y, .8 + .3 * math.sin(t * 7 + i))
     return im.convert("RGB")
 
 
@@ -119,7 +135,7 @@ if __name__ == "__main__":
     tts = Kokoro(str(a.models / "kokoro-v1.0.onnx"), str(a.models / "voices-v1.0.bin"))
     # render() forwards events only within the current scene, so later scenes need the earlier start times.
     _, cues, _ = r.build_audio(tts, LINES)
-    EVENTS.update({c["event"][0]: c["start"] for c in cues if c["event"] and c["event"][0] == "brush"})
+    EVENTS.update({c["event"][0]: c["start"] for c in cues if c["event"] and c["event"][0] in ("brush", "shine")})
     cues, dur = r.render(tts, "short003-tooth-mystery", LINES, True, frame, OUT)
     (EP / "render-manifest.json").write_text(json.dumps({"duration_s": round(dur, 2), "size": "1080x1920", "cost_usd": 0,
         "status": "rendered draft, not uploaded", "youtube_video_id": None,

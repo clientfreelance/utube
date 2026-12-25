@@ -70,7 +70,7 @@ def bin_(c):
 
 def frame(scene, t, events, vertical):
     W, H = (1080, 1920) if vertical else (1920, 1080)
-    im = r.background(W, H).copy()
+    im = r.scenery(W, H, t)
     shown = {i: s for k, i, s in events if k == "show"}
     done = {i: s for k, i, s in events if k == "sort"}
     look = next((i for k, i, _ in reversed(events) if k == "look"), None)
@@ -81,13 +81,15 @@ def frame(scene, t, events, vertical):
     if vertical:
         r.text(im, "FIND YELLOW" if scene == "find" else "SORT IT!", W / 2, 230, 125, (255, 232, 110))
     else:
-        r.put(im, r.friend(0), 170, 800 + 6 * math.sin(t * 2.1), .9)
-        r.put(im, r.friend(1), 1750, 810 + 6 * math.sin(t * 2.1 + 1.3), .9)
+        cheer = scene == "bye" or any(t - s < 1.8 for s in done.values())
+        r.actor(im, 0, 170, 800, .9, t, cheer)
+        r.actor(im, 1, 1750, 810, .9, t, cheer)
     if scene == "find":
         for c in range(3):
             big = 1.8 if look == c else 1.25
             r.put(im, fruit(c), bx[c], 900, big)
-        r.put(im, r.friend(0), 300, 1450, 1.1); r.put(im, r.friend(1), 780, 1470, 1.1)
+        r.actor(im, 0, 300, 1450, 1.1, t, look is not None); r.actor(im, 1, 780, 1470, 1.1, t, look is not None)
+        if look is not None: r.sparkles(im, t, next(s for k, _, s in events if k == "look"), bx[look], 900, 300, 18)
         return im.convert("RGB")
     for c in range(3):
         r.put(im, bin_(c), bx[c], by, k * (1.1 if look == c else 1.0))
@@ -103,11 +105,12 @@ def frame(scene, t, events, vertical):
             x = start[0] + (home[0] - start[0]) * u
             y = start[1] + (home[1] - start[1]) * u - 140 * math.sin(math.pi * u)
             r.put(im, fruit(c), x, y, .75)
+            r.sparkles(im, t, done[n] + 1.2, *home, 170, 11)
         elif n in shown:
             u = r.ease((t - shown[n]) / .6)
             x = start[0] + (W / 2 - start[0]) * u
             y = start[1] + ((850 if vertical else 450) - start[1]) * u
-            r.put(im, fruit(c), x, y, .9 + .9 * u)
+            r.put(im, fruit(c).rotate(12 * math.sin(t * 6), Image.BICUBIC), x, y + 14 * math.sin(t * 5), .9 + .9 * u)
         else:
             r.put(im, fruit(c), *start, .75)
     if scene == "check" and look is not None:
