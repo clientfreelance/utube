@@ -6,7 +6,7 @@
 00:00 Meet the baskets
 00:21 Sort the fruit
 01:29 Look in each basket
-01:45 Find colours at home
+01:44 Find colours at home
 
 **Audience:** Made for Kids.
 **Captions:** output/ep002-long-with-intro.srt

@@ -1,32 +1,32 @@
 1
-00:00:00,600 --> 00:00:03,652
+00:00:00,600 --> 00:00:03,801
 Uh oh! What are these yellow spots on my tooth?
 
 2
-00:00:03,952 --> 00:00:06,257
+00:00:04,101 --> 00:00:06,257
 Detective Tinku is on the case!
 
 3
-00:00:06,457 --> 00:00:08,677
+00:00:06,457 --> 00:00:08,955
 Clue one: a sticky cookie crumb.
 
 4
-00:00:09,277 --> 00:00:11,711
+00:00:09,555 --> 00:00:12,137
 Clue two: a very dry toothbrush.
 
 5
-00:00:12,311 --> 00:00:14,104
+00:00:12,737 --> 00:00:14,637
 Who did it? Can you guess?
 
 6
-00:00:15,804 --> 00:00:19,475
+00:00:16,337 --> 00:00:20,264
 It was plaque! Sticky stuff that stays when we skip brushing.
 
 7
-00:00:19,775 --> 00:00:23,083
+00:00:20,564 --> 00:00:23,979
 Let's brush. Round and round, top and bottom.
 
 8
-00:00:25,283 --> 00:00:28,825
+00:00:26,179 --> 00:00:29,785
 Clean and shiny! Brush morning and night, with a grown-up.
 

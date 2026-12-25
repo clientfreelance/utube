@@ -30,5 +30,5 @@ if __name__ == "__main__":
     rec = recogniser(a.models)
     tts = Kokoro(str(a.models / "kokoro-v1.0.onnx"), str(a.models / "voices-v1.0.bin"))
     for line in a.lines:
-        audio, sr = tts.create(line, voice="af_heart", speed=a.speed, lang="en-us")
+        audio, sr = tts.create(line, voice="af_bella", speed=a.speed, lang="en-us")
         print(f"{line!r:40} {tts.tokenizer.phonemize(line, 'en-us')!r:30} heard: {heard(rec, audio, sr)!r}")

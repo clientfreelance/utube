@@ -1,7 +1,7 @@
 {
  "outputs": {
   "ep002-long": {
-   "duration_s": 111.59,
+   "duration_s": 111.07,
    "chapters": [
     [
      "00:00",
@@ -16,236 +16,236 @@
      "Look in each basket"
     ],
     [
-     "01:37",
+     "01:36",
      "Find colours at home"
     ]
    ],
    "cues": [
     {
      "start": 0.6,
-     "end": 3.31,
+     "end": 3.44,
      "scene": "hello",
      "line": "Pinku and Tinku have picnic fruit to put away."
     },
     {
-     "start": 4.31,
-     "end": 6.87,
+     "start": 4.44,
+     "end": 7.15,
      "scene": "hello",
      "line": "Three baskets: red, yellow, and green."
     },
     {
-     "start": 8.47,
-     "end": 10.26,
+     "start": 8.75,
+     "end": 10.41,
      "scene": "hello",
      "line": "Can you help them sort by colour?"
     },
     {
-     "start": 13.26,
-     "end": 15.14,
+     "start": 13.41,
+     "end": 15.35,
      "scene": "sort",
      "line": "A red apple. Which basket?"
     },
     {
-     "start": 17.94,
-     "end": 19.13,
+     "start": 18.15,
+     "end": 19.2,
      "scene": "sort",
      "line": "The red basket!"
     },
     {
-     "start": 20.73,
-     "end": 22.93,
+     "start": 20.8,
+     "end": 23.02,
      "scene": "sort",
      "line": "A yellow banana. Which basket?"
     },
     {
-     "start": 25.73,
-     "end": 27.01,
+     "start": 25.82,
+     "end": 26.95,
      "scene": "sort",
      "line": "The yellow basket!"
     },
     {
-     "start": 28.61,
-     "end": 30.51,
+     "start": 28.55,
+     "end": 30.53,
      "scene": "sort",
      "line": "A green pear. Which basket?"
     },
     {
-     "start": 33.31,
-     "end": 34.55,
+     "start": 33.33,
+     "end": 34.42,
      "scene": "sort",
      "line": "The green basket!"
     },
     {
-     "start": 36.15,
-     "end": 38.34,
+     "start": 36.02,
+     "end": 38.24,
      "scene": "sort",
      "line": "A yellow banana. Which basket?"
     },
     {
-     "start": 41.14,
-     "end": 42.42,
+     "start": 41.04,
+     "end": 42.17,
      "scene": "sort",
      "line": "The yellow basket!"
     },
     {
-     "start": 44.02,
-     "end": 45.92,
+     "start": 43.77,
+     "end": 45.75,
      "scene": "sort",
      "line": "A green pear. Which basket?"
     },
     {
-     "start": 48.72,
-     "end": 49.96,
+     "start": 48.55,
+     "end": 49.64,
      "scene": "sort",
      "line": "The green basket!"
     },
     {
-     "start": 51.56,
-     "end": 53.44,
+     "start": 51.24,
+     "end": 53.18,
      "scene": "sort",
      "line": "A red apple. Which basket?"
     },
     {
-     "start": 56.24,
-     "end": 57.43,
+     "start": 55.98,
+     "end": 57.03,
      "scene": "sort",
      "line": "The red basket!"
     },
     {
-     "start": 59.03,
-     "end": 60.93,
+     "start": 58.63,
+     "end": 60.61,
      "scene": "sort",
      "line": "A green pear. Which basket?"
     },
     {
-     "start": 63.73,
-     "end": 64.97,
+     "start": 63.41,
+     "end": 64.5,
      "scene": "sort",
      "line": "The green basket!"
     },
     {
-     "start": 66.57,
-     "end": 68.45,
+     "start": 66.1,
+     "end": 68.04,
      "scene": "sort",
      "line": "A red apple. Which basket?"
     },
     {
-     "start": 71.25,
-     "end": 72.44,
+     "start": 70.84,
+     "end": 71.89,
      "scene": "sort",
      "line": "The red basket!"
     },
     {
-     "start": 74.04,
-     "end": 76.24,
+     "start": 73.49,
+     "end": 75.7,
      "scene": "sort",
      "line": "A yellow banana. Which basket?"
     },
     {
-     "start": 79.04,
-     "end": 80.32,
+     "start": 78.5,
+     "end": 79.63,
      "scene": "sort",
      "line": "The yellow basket!"
     },
     {
-     "start": 81.92,
-     "end": 84.37,
+     "start": 81.23,
+     "end": 83.62,
      "scene": "check",
      "line": "All sorted. Let's look in each basket."
     },
     {
-     "start": 85.37,
-     "end": 87.29,
+     "start": 84.62,
+     "end": 86.57,
      "scene": "check",
      "line": "Red apples. One, two, three."
     },
     {
-     "start": 89.29,
-     "end": 91.49,
+     "start": 88.57,
+     "end": 90.85,
      "scene": "check",
      "line": "Yellow bananas. One, two, three."
     },
     {
-     "start": 93.49,
-     "end": 95.51,
+     "start": 92.85,
+     "end": 94.87,
      "scene": "check",
      "line": "Green pears. One, two, three."
     },
     {
-     "start": 97.51,
-     "end": 100.33,
+     "start": 96.87,
+     "end": 99.84,
      "scene": "bye",
      "line": "You sorted by colour. Red, yellow, and green!"
     },
     {
-     "start": 102.33,
-     "end": 105.1,
+     "start": 101.84,
+     "end": 104.72,
      "scene": "bye",
      "line": "What red things can you see near you? Tell a grown-up."
     },
     {
-     "start": 108.1,
-     "end": 109.09,
+     "start": 107.72,
+     "end": 108.57,
      "scene": "bye",
      "line": "Bye bye!"
     }
    ]
   },
   "short1-sort-three": {
-   "duration_s": 17.17,
+   "duration_s": 16.91,
    "chapters": [],
    "cues": [
     {
      "start": 0.6,
-     "end": 2.58,
+     "end": 2.56,
      "scene": "sort",
      "line": "Which basket? A red apple."
     },
     {
-     "start": 4.58,
-     "end": 5.33,
+     "start": 4.56,
+     "end": 5.12,
      "scene": "sort",
      "line": "Red!"
     },
     {
-     "start": 6.13,
-     "end": 7.33,
+     "start": 5.92,
+     "end": 7.05,
      "scene": "sort",
      "line": "A yellow banana."
     },
     {
-     "start": 9.33,
-     "end": 10.09,
+     "start": 9.05,
+     "end": 9.77,
      "scene": "sort",
      "line": "Yellow!"
     },
     {
-     "start": 10.89,
-     "end": 11.94,
+     "start": 10.57,
+     "end": 11.49,
      "scene": "sort",
      "line": "A green pear."
     },
     {
-     "start": 13.94,
-     "end": 15.37,
+     "start": 13.49,
+     "end": 15.11,
      "scene": "sort",
      "line": "Green! Good sorting."
     }
    ]
   },
   "short2-find-yellow": {
-   "duration_s": 9.52,
+   "duration_s": 9.33,
    "chapters": [],
    "cues": [
     {
      "start": 0.6,
-     "end": 2.16,
+     "end": 2.05,
      "scene": "find",
      "line": "Can you find the yellow one?"
     },
     {
-     "start": 5.66,
-     "end": 7.02,
+     "start": 5.55,
+     "end": 6.83,
      "scene": "find",
      "line": "The banana is yellow!"
     }
