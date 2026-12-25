@@ -271,20 +271,8 @@ def animate(cast, homes, clouds, balloons, letters, bits, cam, frame):
     cam.location = (.5 * math.sin(t * .55), -14.4 + 1.9 * ease, 3.3 - .35 * ease)
 
 
-def build():
-    bpy.ops.wm.read_factory_settings(use_empty=True)
-    MATS.clear(); MESH.clear()
-    cast = [
-        person("Dada", 1.12, (245, 245, 235), (170, 150, 120), (235, 235, 240), "bald", glasses=True, moustache=True),
-        person("Dad", 1.22, (45, 130, 210), (60, 75, 110), (55, 35, 30), "short"),
-        person("Pinku", .82, (255, 95, 150), (255, 200, 60), (50, 30, 30), "pigtails", dress=True),
-        person("Tinku", .82, (250, 140, 40), (50, 90, 180), (50, 30, 30), "cap"),
-        person("Mum", 1.15, (30, 170, 150), (110, 60, 130), (60, 35, 30), "bun", dress=True),
-        person("Dadi", 1.05, (150, 80, 190), (240, 190, 70), (220, 220, 228), "bun", dress=True, glasses=True),
-    ]
-    homes = [(-4.0, .9, .7), (-2.45, .6, .4), (-.75, -.5, .1), (.75, -.5, .25), (2.4, .6, .55), (3.95, .9, .85)]
-    clouds, balloons = scenery()
-    letters, bits = title(), confetti()
+def stage():
+    """Sky, lights and camera."""
     scene = bpy.context.scene
     world = bpy.data.worlds.new("w"); scene.world = world; world.use_nodes = True
     nt = world.node_tree
@@ -302,6 +290,24 @@ def build():
     camera = bpy.data.cameras.new("cam"); camera.lens = 46
     cam = bpy.data.objects.new("cam", camera); scene.collection.objects.link(cam); scene.camera = cam
     cam.rotation_euler = (math.radians(87), 0, 0)
+    return scene, cam
+
+
+def build():
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    MATS.clear(); MESH.clear()
+    cast = [
+        person("Dada", 1.12, (245, 245, 235), (170, 150, 120), (235, 235, 240), "bald", glasses=True, moustache=True),
+        person("Dad", 1.22, (45, 130, 210), (60, 75, 110), (55, 35, 30), "short"),
+        person("Pinku", .82, (255, 95, 150), (255, 200, 60), (50, 30, 30), "pigtails", dress=True),
+        person("Tinku", .82, (250, 140, 40), (50, 90, 180), (50, 30, 30), "cap"),
+        person("Mum", 1.15, (30, 170, 150), (110, 60, 130), (60, 35, 30), "bun", dress=True),
+        person("Dadi", 1.05, (150, 80, 190), (240, 190, 70), (220, 220, 228), "bun", dress=True, glasses=True),
+    ]
+    homes = [(-4.0, .9, .7), (-2.45, .6, .4), (-.75, -.5, .1), (.75, -.5, .25), (2.4, .6, .55), (3.95, .9, .85)]
+    clouds, balloons = scenery()
+    letters, bits = title(), confetti()
+    scene, cam = stage()
     return scene, (cast, homes, clouds, balloons, letters, bits, cam)
 
 
