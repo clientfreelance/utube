@@ -1,15 +1,15 @@
 {
- "run_id": "2026-12-23-01",
- "stage": "QA",
- "episode": "E002",
+ "run_id": "2026-12-26-01",
+ "stage": "READY_FOR_OWNER_UPLOAD_DECISION",
+ "episode": "S004",
  "stop_switch": false,
  "retries": 0,
  "cost_usd": 0,
  "verified_account_actions": [],
  "blockers": [
   "no YouTube Studio access",
-  "human audio/video review",
-  "competitor thumbnails not viewed (i.ytimg.com not allowed)"
+  "publishing not authorised",
+  "trademark check for Tinkumelon not done"
  ],
- "next": "owner watch-through of E002 and Short 003"
+ "next": "owner decides whether and when to upload Short 004; rename channel first"
 }
